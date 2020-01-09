@@ -5,9 +5,26 @@
 A List is a data structure in Python which is changeable or mutable ordered sequence of elements.
 
 ```python
-A = [5, 13, "TERER", (43, 123)]
+new_list = []
+my_list = [5, 13, "TERER", (43, 123)]
 ```
 
+A tuple is data structure used to store the elements and is immutable.
+```python
+new_tuple = ()
+my_tuple = ('Answer', 656, 'Bharat')
+```
+
+A Set is an unordered datastructure where sequence is not maintained and is stores only distinct elements
+```python
+new_set = set()
+my_set = {"Ganesh", 94, "Ram", 94}
+```
+It will display the output as 
+```python
+my_set
+{94, "Ganesh","Ram"}
+``` 
 ***
 
 ### Dictionaries
