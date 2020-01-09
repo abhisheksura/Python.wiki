@@ -17,3 +17,4 @@ A List is a data structure in Python which is changeable or mutable ordered sequ
 ***
 ### Iterators
 ***
+### Map, filter, reduce
