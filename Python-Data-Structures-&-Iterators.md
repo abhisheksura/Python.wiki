@@ -4,6 +4,10 @@
 ### List, Tuples & Sets
 A List is a data structure in Python which is changeable or mutable ordered sequence of elements.
 
+```python
+A = [5, 13, "TERER", (43, 123)]
+```
+
 ***
 
 ### Dictionaries
@@ -12,9 +16,55 @@ A List is a data structure in Python which is changeable or mutable ordered sequ
 ### Comprehensions
 ***
 ### Decorators
+A decorator is a special kind of function that either takes a function and returns a function, or takes a class and returns a class.
+    
+The @ symbol is just syntactic sugar that allows you to decorate something in a way that's easy to read
+
+It takes one function makes some necessary changes(decorate it) and return the same function with decorations like html, formatting etc
+```python
+def decorator_function(original_function):
+    def wrapper_function():
+        print "<font color ='greeen'>"
+        return original_function()
+    return wrapper_function
+
+def display():
+    print "Display Function"
+    
+decorated_display = decorator_function(display)
+
+decorated_display()
+
+OR
+
+@decorator_function
+display()
+```
 ***
 ### Generators
+A generator is a function that returns an object (iterator) which we can iterate over (one value at a time).
+    
+Generators are a simple and powerful tool for creating iterators. They are written like regular functions but use the yield statement whenever they want to return data.
+    
+Each time next() is called on it, the generator resumes where it left off (it remembers all the data values and which statement was last executed)
+
+
+```python
+def  square(nums):
+    for i in nums:
+         yield(i*i)
+
+mynums = square([1,2,3,4]
+next(mynums)
+1
+next(mynums)
+4
+next(mynums)
+9
+```
+
+
 ***
 ### Iterators
 ***
-### Map, filter, reduce
+
