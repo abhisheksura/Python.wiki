@@ -33,7 +33,7 @@ my_set
 ### Comprehensions
 ***
 ### Decorators
-A decorator is a special kind of function that either takes a function and returns a function, or takes a class and returns a class.
+A decorator is a special kind of function that either takes a function/class as an argument, adds some functionality and returns a functionwithout altering the source code of the original function.
     
 The @ symbol is just syntactic sugar that allows you to decorate something in a way that's easy to read
 
