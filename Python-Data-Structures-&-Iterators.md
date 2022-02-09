@@ -57,6 +57,27 @@ OR
 @decorator_function
 display()
 ```
+
+***
+### Iterators
+
+**Iterable** -  Anything which you can loop over is iterable. Eg: List
+For an object to be iterable it should have __iter__() method
+
+**Iterator**- Iterator is simply an object which can return data one at a time while iterating over it.
+For an object to be iterator it should have 2 methods
+* iter
+* next
+
+Use Cases - Used for large sets of data to save the resources by calling one element at a time.
+
+Generally iterators are implemented in python using generators.
+
+***
+For loop internally creates an iterator object and iterates using next until StopIterator exception is occured
+
+For loop internally uses while loop 
+
 ***
 ### Generators
 A generator is a function that returns an object (iterator) which we can iterate over (one value at a time).
@@ -81,7 +102,5 @@ next(mynums)
 ```
 
 
-***
-### Iterators
-***
+
 
